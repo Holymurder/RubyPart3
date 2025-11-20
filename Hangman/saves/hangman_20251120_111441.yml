@@ -1,0 +1,17 @@
+---
+secret: boolean
+correct_letters:
+- _
+- o
+- o
+- l
+- _
+- a
+- _
+wrong_letters:
+- m
+- p
+- "y"
+- j
+- g
+max_incorrect: 6

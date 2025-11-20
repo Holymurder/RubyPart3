@@ -1,0 +1,14 @@
+---
+secret: japanese
+correct_letters:
+- _
+- a
+- _
+- a
+- _
+- _
+- _
+- _
+wrong_letters:
+- b
+max_incorrect: 6
